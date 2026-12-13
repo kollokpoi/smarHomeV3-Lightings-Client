@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "primeicons/primeicons.css";
+
+:root {
+  --color-font-primary: rgb(255, 255, 255);
+  --color-font-secondary: rgb(49, 49, 49);
+  --color-font-accent: rgb(110, 110, 110);
+  --color-font-oposit: rgb(110, 110, 110);
+
+  --color-back-primary: #0d1117;
+  --color-back-secondary: #010409;
+  --color-back-accent: rgb(110, 110, 110);
+  --color-back-hover: rgb(71, 71, 71);
+  --color-back-oposit: rgb(0, 0, 0);
+}
+
+
+@theme {
+  --color-font-primary: var(--color-font-primary);
+  --color-font-secondary: var(--color-font-secondary);
+  --color-font-accent: var(--color-font-accent);
+  --color-font-oposit: var(--color-font-oposit);
+  --color-back-primary: var(--color-back-primary);
+  --color-back-secondary: var(--color-back-secondary);
+  --color-back-accent: var(--color-back-accent);
+  --color-back-oposit: var(--color-back-oposit);
+  --color-back-hover: var(--color-back-hover);
+}

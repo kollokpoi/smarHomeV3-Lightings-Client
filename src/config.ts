@@ -1,0 +1,1 @@
+export const WS_URL = 'ws://192.168.0.4/ws';
